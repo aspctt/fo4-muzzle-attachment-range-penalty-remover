@@ -1,0 +1,60 @@
+# MARPR picks attachments by name through RobCo Patcher, so most problems come down to an
+# attachment with an unusual name or RobCo Patcher not running. The form asks for both.
+
+name: Bug report
+description: An attachment that still has its range penalty, a wrong range, a crash or another problem with Muzzle Attachment Range Penalty Remover
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: The weapon and attachment, which mod they come from, and the range you see with and without the attachment. A screenshot of the workbench helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: The version of the file you downloaded from Nexus Mods.
+      placeholder: "1.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: options
+    attributes:
+      label: Optional patches
+      options:
+        - None
+        - Flamer Compression Nozzle
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Fallout 4 version
+      options:
+        - Old-gen
+        - Next-Gen
+        - Anniversary
+    validations:
+      required: true
+  - type: input
+    id: robco-version
+    attributes:
+      label: RobCo Patcher version
+      placeholder: 6.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: load-order
+    attributes:
+      label: Mod list
+      description: Your plugins in load order, for example from `plugins.txt` or the Plugins tab of your mod manager, and any other RobCo Patcher mods you use.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: RobCo Patcher's log from `Documents\My Games\Fallout4\F4SE`. For a crash, also attach the newest crash log from Buffout 4 in the same folder.
