@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.4] - 2025-03-06
+## [1.4.0] - 2025-03-06
 
 ### Changed
 
@@ -25,13 +25,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Installing with Vortex
 
-## [1.3] - 2024-05-29
+## [1.3.0] - 2024-05-29
 
 ### Added
 
 - A plugin for the Pipe Grenade Launcher and Chinese Grenade Launcher from the Next-Gen Creation Club content
 
-## [1.2] - 2021-10-07
+## [1.2.0] - 2021-10-07
 
 ### Added
 
@@ -39,13 +39,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Separate plugins for Far Harbor and Nuka-World
 - An optional patch that makes the Flamer's Compression Nozzle raise its range instead of lowering it
 
-## [1.1] - 2021-09-27
+## [1.1.0] - 2021-09-27
 
 ### Fixed
 
-- A basic but crucial mistake in 1.0
+- A basic but crucial mistake in 1.0.0
 
-## [1.0] - 2021-09-27
+## [1.0.0] - 2021-09-27
 
 First release, as a DLC and a no-DLC file.
 

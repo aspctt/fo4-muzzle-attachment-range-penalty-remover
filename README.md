@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> Muzzle Attachment Range Penalty Remover </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Version" src="https://img.shields.io/badge/Version-1.4-orange">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-orange">
 	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
 </p>
@@ -39,7 +39,7 @@ Laser muzzles keep their penalty, the Gyro Compensating Lens included. MARPR goe
 
 ## Installation
 
-Install the 1.4 file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54728?tab=files) with a mod manager. The installer always puts in the main INI and offers the Flamer patch as an option. To install by hand, copy the `F4SE` folder from `01 Main File` into `Data`, and the one from `02 Optional Patches` too if you want the Flamer patch.
+Install the 1.4.0 file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54728?tab=files) with a mod manager. The installer always puts in the main INI and offers the Flamer patch as an option. To install by hand, copy the `F4SE` folder from `01 Main File` into `Data`, and the one from `02 Optional Patches` too if you want the Flamer patch.
 
 Load order does not matter, since there is no plugin to sort.
 
@@ -47,7 +47,7 @@ Load order does not matter, since there is no plugin to sort.
 
 `Mod` holds the release exactly as it is zipped: the FOMOD installer in `fomod`, and the two folders it installs from, each laid out like the game's `Data` folder. Link `01 Main File` into Mod Organizer 2 as a mod, or copy its `F4SE` folder into `Data`, to play the current state. A release zips the contents of `Mod` as they are, with no archives to build.
 
-`Mod` is identical to the 1.4 release. The plugin-based 1.3.1, which Nexus still offers as the Next-Gen file, is not in the repository.
+`Mod` is identical to the 1.4.0 release. The plugin-based 1.3.1, which Nexus still offers as the Next-Gen file, is not in the repository.
 
 ## Licensing
 
