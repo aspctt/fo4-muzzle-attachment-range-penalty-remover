@@ -1,0 +1,26 @@
+# Text files: detected automatically, stored and checked out with LF endings.
+# "text=auto" rather than a bare "text" matters. Setting it outright declares
+# every file in the repository to be text, which overrides Git's own detection
+# and strips CR bytes out of binaries as they are committed.
+* text=auto eol=lf
+
+# Game data, kept byte for byte. The RobCo Patcher INIs use CRLF endings, and the
+# FOMOD's info.xml mixes CRLF and LF inside UTF-16. Normalising either would put
+# different files into the next release zip than the ones that were tested, so
+# nothing under Mod is converted. Git shows the UTF-16 XML files as binary in
+# diffs because of their NUL bytes; converting them to UTF-8 to fix that would
+# break the byte-for-byte rule.
+Mod/** -text
+
+# Binaries, kept byte for byte and never diffed or merged as text. Auto-detection
+# already covers most of these; naming them is the belt to its braces, since the
+# failure is silent and only shows up in a fresh clone.
+*.esp binary
+*.esm binary
+*.esl binary
+*.ba2 binary
+*.psd binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary

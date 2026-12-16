@@ -1,0 +1,41 @@
+###############################################################################
+# Muzzle Attachment Range Penalty Remover - .gitignore for a Fallout 4 mod
+###############################################################################
+
+## Release builds
+# A release zips the contents of Mod as they are, FOMOD installer included. The zip
+# is rebuilt from Mod on demand, so carrying it in history would only bloat every
+# clone. The mod ships no BA2 archives today; any future one is a build output too.
+*.zip
+*.7z
+*.rar
+*.ba2
+Release/
+Releases/
+
+## Backups
+# Written by xEdit, the Creation Kit and other tools next to the file they save. The
+# game never loads them, and they must not end up in a release zip.
+*.bak
+*.backup
+FO4Edit Backups/
+FO4Edit Cache/
+
+## IDE / editor cruft
+.vs/
+.vscode/
+.idea/
+
+## OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+###############################################################################
+# Local-only reference material. NOT for publication.
+#
+# Holds the Nexus page text and its preview, Photoshop sources for the banner,
+# thumbnail and comparison images, the screenshots they were made from, and the
+# plugin-based 1.3.1 release. Kept locally for reference and never committed.
+###############################################################################
+external-files/
