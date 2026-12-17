@@ -17,18 +17,30 @@ body:
     attributes:
       label: Mod version
       description: The version of the file you downloaded from Nexus Mods.
-      placeholder: "1.4.0"
+      placeholder: "1.5.0"
     validations:
       required: true
+  # Since 1.5.0 every attachment type is its own installer option, so a missing penalty fix
+  # can simply be an option left out. Not required, since 1.4.0 and older only had the Flamer
+  # patch to pick.
   - type: dropdown
     id: options
     attributes:
-      label: Optional patches
+      label: Installer options
+      description: Everything you picked in the installer. On 1.4.0 or older, pick the Flamer patch if you installed it.
+      multiple: true
       options:
-        - None
+        - Bayonets
+        - Muzzle Brakes
+        - Compensators
+        - Gyro Compensating Lenses
+        - Shredder and Stabilizer
+        - Suppressors +30 Range
+        - Suppressors +15 Range
+        - Suppressors No Penalty
         - Flamer Compression Nozzle
     validations:
-      required: true
+      required: false
   - type: dropdown
     id: game
     attributes:
