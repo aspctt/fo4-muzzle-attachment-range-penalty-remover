@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> Muzzle Attachment Range Penalty Remover </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-orange">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.5.0-orange">
 	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
 </p>
@@ -50,7 +50,7 @@ Load order does not matter, since there is no plugin to sort.
 
 `Mod` holds the release exactly as it is zipped: the FOMOD installer in `fomod`, and one folder for each option it installs from, each laid out like the game's `Data` folder. To play the current state, link the folders you want into Mod Organizer 2 as mods, or copy their `F4SE` folders into `Data`. The three suppressor folders all write `MARPR-Suppressors.ini`, so use one of them at most. A release zips the contents of `Mod` as they are, with no archives to build.
 
-`Mod` holds the work toward 1.5.0, which started from the 1.4.0 release, and this README already describes it. Until 1.5.0 is out, the Nexus file is 1.4.0, which has no options and installs every patch with the +30 suppressor bonus. The plugin-based 1.3.1, which Nexus still offers as the Next-Gen file, is not in the repository.
+The repository starts from the 1.4.0 release. The plugin-based 1.3.1, still on Nexus as an optional file, is not in it.
 
 ## Licensing
 

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-17
+
 ### Added
 
 - Installer options for each attachment type, so bayonets, muzzle brakes, compensators, gyro compensating lenses and the Shredder and Stabilizer can each be left out
