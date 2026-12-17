@@ -17,20 +17,21 @@
 
 ## Description
 
-Muzzle Attachment Range Penalty Remover, MARPR for short, takes the range penalty off bayonets, muzzle brakes and compensators, and turns the suppressor's penalty into a bonus of the same size. A 10mm pistol with 83 range keeps all of it with a compensator, and a suppressor takes it to 113 where vanilla drops it to 53.
+Muzzle Attachment Range Penalty Remover, MARPR for short, takes the range penalty off bayonets, muzzle brakes, compensators and gyro compensating lenses, and turns the suppressor's penalty into a bonus of the same size. A 10mm pistol with 83 range keeps all of it with a compensator, and a suppressor takes it to 113 where vanilla drops it to 53.
 
-There is no plugin. MARPR is a pair of [RobCo Patcher](https://www.nexusmods.com/fallout4/mods/69798) INI files that pick the attachments by name when the game loads, so modded weapons get the same treatment as long as their attachments use the usual names.
+There is no plugin. MARPR is a set of [RobCo Patcher](https://www.nexusmods.com/fallout4/mods/69798) INI files, one for each installer option, that pick the attachments by name when the game loads. Modded weapons get the same treatment as long as their attachments use the usual names.
 
 ## Features
 
-* **Bayonets, muzzle brakes and compensators** lose their minimum and maximum range penalty. Any weapon mod with "Bayonet" or "Compensator" in its name counts, and so does any with both "Muzzle" and "Brake".
-* **Suppressors add range** instead of taking it away, by the same amount vanilla takes. "Silencer" counts as well.
+* **Bayonets, muzzle brakes, compensators and gyro compensating lenses** lose their minimum and maximum range penalty. MARPR goes by the name, so it looks for "Bayonet" or "Compensator" anywhere in it, "Muzzle" together with "Brake" or "Break", or "Compensating" together with "Lens". Letter case does not matter.
+* **Suppressors add range** instead of taking it away. Vanilla takes 30 off the Pip-Boy range, and the installer offers +30, +15 or simply no penalty. Pick none of them and suppressors stay vanilla. "Silencer" counts as well.
 * **The Minigun's Shredder and the Missile Launcher's Stabilizer** lose their penalty too. Their names give nothing away, so they are picked by form ID.
+* **Every attachment type is its own installer option**, so bayonets can keep their penalty while muzzle brakes lose theirs.
 * **Far Harbor, Nuka-World and Creation Club weapons** follow the same rules, with no separate files.
 * **An optional Flamer patch** sets the Compression Nozzle's range to 2048, four times the 512 it has in vanilla.
 * **No plugin**, so it takes no load order slot.
 
-Laser muzzles keep their penalty, the Gyro Compensating Lens included. MARPR goes by the name, and that name never says Compensator.
+The attachment descriptions still say "Reduced range.", "Inferior range." or "Poor range.", since RobCo Patcher has no way to change them. The laser Beam Splitter keeps its penalty.
 
 ## Requirements
 
@@ -39,15 +40,17 @@ Laser muzzles keep their penalty, the Gyro Compensating Lens included. MARPR goe
 
 ## Installation
 
-Install the 1.4.0 file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54728?tab=files) with a mod manager. The installer always puts in the main INI and offers the Flamer patch as an option. To install by hand, copy the `F4SE` folder from `01 Main File` into `Data`, and the one from `02 Optional Patches` too if you want the Flamer patch.
+Install the main file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54728?tab=files) with a mod manager. The installer ticks every attachment type and the +30 suppressor bonus by default, and offers the Flamer patch as an option. To install by hand, copy the `F4SE` folder of each option you want into `Data`, with at most one of the three suppressor folders.
+
+When updating from 1.4.0, uninstall it first or let the mod manager replace it. Merging over it in Mod Organizer 2 keeps 1.4.0's `MARPR-Main.ini`, which patches every attachment type whatever you picked. By hand, delete that file from `Data\F4SE\Plugins\RobCo_Patcher\objectModification\MARPR`.
 
 Load order does not matter, since there is no plugin to sort.
 
 ## Working From Source
 
-`Mod` holds the release exactly as it is zipped: the FOMOD installer in `fomod`, and the two folders it installs from, each laid out like the game's `Data` folder. Link `01 Main File` into Mod Organizer 2 as a mod, or copy its `F4SE` folder into `Data`, to play the current state. A release zips the contents of `Mod` as they are, with no archives to build.
+`Mod` holds the release exactly as it is zipped: the FOMOD installer in `fomod`, and one folder for each option it installs from, each laid out like the game's `Data` folder. To play the current state, link the folders you want into Mod Organizer 2 as mods, or copy their `F4SE` folders into `Data`. The three suppressor folders all write `MARPR-Suppressors.ini`, so use one of them at most. A release zips the contents of `Mod` as they are, with no archives to build.
 
-`Mod` is identical to the 1.4.0 release. The plugin-based 1.3.1, which Nexus still offers as the Next-Gen file, is not in the repository.
+`Mod` holds the work toward 1.5.0, which started from the 1.4.0 release, and this README already describes it. Until 1.5.0 is out, the Nexus file is 1.4.0, which has no options and installs every patch with the +30 suppressor bonus. The plugin-based 1.3.1, which Nexus still offers as the Next-Gen file, is not in the repository.
 
 ## Licensing
 

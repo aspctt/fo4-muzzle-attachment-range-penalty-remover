@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Installer options for each attachment type, so bayonets, muzzle brakes, compensators, gyro compensating lenses and the Shredder and Stabilizer can each be left out
+- Installer choices for suppressors: +30 range as before, +15 range or no penalty, or none of them to keep vanilla's -30
+
+### Changed
+
+- The main INI is split into one INI per installer option, so remove 1.4.0 before updating instead of merging over it
+- The installer lists aspctt as the author, and its description matches the Nexus summary
+
+### Removed
+
+- The installer's unused Far Harbor, Nuka-World and Creation Club images
+
+### Fixed
+
+- The Gyro Compensating Lens and Quantum Gyro Compensating Lens on laser weapons kept their range penalty, since the compensator filter looks for "Compensator"
+- Muzzle brakes that other mods spell "Muzzle Break" kept their range penalty
+
 ## [1.4.0] - 2025-03-06
 
 ### Changed
