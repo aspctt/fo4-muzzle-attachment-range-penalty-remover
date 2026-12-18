@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-18
+
+### Added
+
+- Workbench descriptions lose their range penalty text, and suppressors say "Improved range." with the +30 bonus or "Better range." with +15; this matches English texts only
+- The Flamer patch's Compression Nozzle says "Superior range." instead of "Reduced range."
+
+### Changed
+
+- RobCo Patcher 6.3.0 or newer is required, the first version that can change descriptions
+
 ## [1.5.0] - 2026-12-17
 
 ### Added
