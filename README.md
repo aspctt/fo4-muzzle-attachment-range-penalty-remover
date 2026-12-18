@@ -26,17 +26,18 @@ There is no plugin. MARPR is a set of [RobCo Patcher](https://www.nexusmods.com/
 * **Bayonets, muzzle brakes, compensators and gyro compensating lenses** lose their minimum and maximum range penalty. MARPR goes by the name, so it looks for "Bayonet" or "Compensator" anywhere in it, "Muzzle" together with "Brake" or "Break", or "Compensating" together with "Lens". Letter case does not matter.
 * **Suppressors add range** instead of taking it away. Vanilla takes 30 off the Pip-Boy range, and the installer offers +30, +15 or simply no penalty. Pick none of them and suppressors stay vanilla. "Silencer" counts as well.
 * **The Minigun's Shredder and the Missile Launcher's Stabilizer** lose their penalty too. Their names give nothing away, so they are picked by form ID.
+* **Workbench descriptions match.** "Reduced range.", "Inferior range.", "Poor range." and "Worse range." leave the attachment descriptions, and suppressors say "Improved range." with the +30 bonus or "Better range." with +15.
 * **Every attachment type is its own installer option**, so bayonets can keep their penalty while muzzle brakes lose theirs.
 * **Far Harbor, Nuka-World and Creation Club weapons** follow the same rules, with no separate files.
-* **An optional Flamer patch** sets the Compression Nozzle's range to 2048, four times the 512 it has in vanilla.
+* **An optional Flamer patch** sets the Compression Nozzle's range to 2048, four times the 512 it has in vanilla, and its description says "Superior range." instead of "Reduced range."
 * **No plugin**, so it takes no load order slot.
 
-The attachment descriptions still say "Reduced range.", "Inferior range." or "Poor range.", since RobCo Patcher has no way to change them. The laser Beam Splitter keeps its penalty.
+RobCo Patcher matches the English wording, so on a game in another language the descriptions keep their range text. The laser Beam Splitter keeps its penalty.
 
 ## Requirements
 
 * Fallout 4 on old-gen (1.10.163), Next-Gen or Anniversary, with no DLC needed.
-* [RobCo Patcher](https://www.nexusmods.com/fallout4/mods/69798), and through it [Fallout 4 Script Extender (F4SE)](https://www.nexusmods.com/fallout4/mods/42147) and [Runtime Database](https://www.nexusmods.com/fallout4/mods/108394).
+* [RobCo Patcher](https://www.nexusmods.com/fallout4/mods/69798) 6.3.0 or newer, and through it [Fallout 4 Script Extender (F4SE)](https://www.nexusmods.com/fallout4/mods/42147) and [Runtime Database](https://www.nexusmods.com/fallout4/mods/108394).
 
 ## Installation
 
