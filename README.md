@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> Muzzle Attachment Range Penalty Remover </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Version" src="https://img.shields.io/badge/Version-1.5.1-orange">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.5.2-orange">
 	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
 </p>

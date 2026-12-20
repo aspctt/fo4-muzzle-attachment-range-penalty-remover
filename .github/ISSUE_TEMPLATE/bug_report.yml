@@ -17,7 +17,7 @@ body:
     attributes:
       label: Mod version
       description: The version of the file you downloaded from Nexus Mods.
-      placeholder: "1.5.1"
+      placeholder: "1.5.2"
     validations:
       required: true
   # Since 1.5.0 every attachment type is its own installer option, so a missing penalty fix
